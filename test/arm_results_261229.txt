@@ -1,0 +1,41 @@
+﻿ARM emulation - UART, CS, SPI flash and sensor I/O mocked
+PlatformIO ststm32 11.0.0, bluepill_f103c8
+card_config_fix_261229.bin SHA256 7125126ABB8571EFCE16B1FC228C5E97383C59424D418ADB87455499928BD0B2
+37 checks passed
+PASS boot and read
+PASS write then read, same receive batch
+PASS reboot preserved configuration
+PASS foreign IMEI
+PASS CS high then short write
+PASS checksum
+PASS truncated then intact
+PASS partial timeout
+PASS normal split packet
+PASS two addressed writes in order
+PASS other phase timing does not cancel write
+PASS timing broadcast saved silently
+PASS same phase retains delay, no redundant erase
+PASS invalid phase
+PASS local SN preserved
+PASS bad readback on last byte
+PASS XVD processed during flash, no early ACK
+PASS no ACK after CS released
+PASS sensor 11/11 no spontaneous write/read/delete
+PASS sensor 11/04 no spontaneous write/read/delete
+PASS sensor 11/0c no spontaneous write/read/delete
+PASS sensor 2c/11 no spontaneous write/read/delete
+PASS sensor 2c/0c no spontaneous write/read/delete
+PASS sensor 00/1f no spontaneous write/read/delete
+PASS queued slot request cancelled across CS release/reselect
+PASS Flash timeout reports failure and keeps current RAM config
+PASS legacy 17-byte XVD handled and short frame ignored
+PASS wrong lengths and phase zero broadcast
+PASS delay applied to correct phase
+PASS eight pending requests in order
+PASS header bytes inside XVD ignored
+PASS maximum length frame followed by read
+PASS disable phase without deleting ID
+PASS ignore delete unless selected
+PASS invalid identity not silently replaced
+PASS blank Flash initialized with stable identity
+PASS unconfigured card survives reboot
